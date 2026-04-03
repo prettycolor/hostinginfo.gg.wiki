@@ -6,7 +6,7 @@ The results from each probe feed into an evidence fusion engine that weights sig
 
 ## Who uses it
 
-**GoDaddy inbound sales.** New reps use it to learn how DNS, hosting, and security layers work together. Instead of reading docs about SPF records or TLS certificates, they scan real domains and see the results broken down.
+Anyone who needs to understand a domain's infrastructure quickly. Sales teams use it to qualify prospects. Engineers use it to audit configs. The scan results break down everything from TLS certificates to email auth without needing to run separate tools.
 
 ## What it scans
 

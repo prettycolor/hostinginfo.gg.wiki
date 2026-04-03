@@ -2,7 +2,7 @@
 
 Point it at a domain. It pulls back the full picture — hosting provider, CDN, WAF, TLS config, email authentication, DNS records, performance scores, and threat intel. Everything gets combined into a single confidence-weighted security score.
 
-Built for GoDaddy inbound sales to train new reps on DNS, hosting, and security diagnostics.
+Scan any domain and get the full infrastructure breakdown in seconds.
 
 ---
 

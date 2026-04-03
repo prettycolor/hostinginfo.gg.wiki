@@ -1,6 +1,6 @@
 # Gamification System
 
-The primary users are GoDaddy sales reps learning infrastructure concepts. Scanning domains and reading results is more engaging when there's progression — so the app has an XP economy, levels, avatars, and a leaderboard.
+The gamification exists because scanning domains and reading results is more engaging when there's progression — so the app has an XP economy, levels, avatars, and a leaderboard.
 
 ## XP Economy
 
