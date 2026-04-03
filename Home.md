@@ -10,14 +10,14 @@ Scan any domain and get the full infrastructure breakdown in seconds.
 
 | | Section | What you'll find |
 |:---:|---------|-----------------|
-| 🏗️ | **[[System Architecture]]** | Full stack diagram, how the layers connect |
-| 🔍 | **[[Intelligence Engine]]** | How 11 probes run in parallel and fuse into one score |
-| 🧩 | **[[Probe Modules]]** | Deep dive on each of the 11 scanning modules |
-| 🔐 | **[[Authentication]]** | OAuth flow with 5 providers, JWT, session management |
-| 🎮 | **[[Gamification System]]** | XP economy, 50 levels, 76 avatars, leaderboard |
-| 📡 | **[[Monitoring]]** | Scheduled scans, email alerts, PDF reports |
-| 🧪 | **[[Testing Strategy]]** | 44 test suites across all modules |
-| 🚀 | **[[Quick Start]]** | Clone to running in 5 commands |
+| → | **[[System Architecture]]** | Full stack diagram, how the layers connect |
+| → | **[[Intelligence Engine]]** | How 11 probes run in parallel and fuse into one score |
+| → | **[[Probe Modules]]** | Deep dive on each of the 11 scanning modules |
+| → | **[[Authentication]]** | OAuth flow with 5 providers, JWT, session management |
+| → | **[[Gamification System]]** | XP economy, 50 levels, 76 avatars, leaderboard |
+| → | **[[Monitoring]]** | Scheduled scans, email alerts, PDF reports |
+| → | **[[Testing Strategy]]** | 44 test suites across all modules |
+| → | **[[Quick Start]]** | Clone to running in 5 commands |
 
 ---
 
